@@ -94,6 +94,10 @@ Das Licht auf der Rüstung ist heller und neutraler. Violetter Dunst trennt den 
 
 ### Wiederholbare Prüfung
 
+Prüfe das Querformat auch mit eingeblendeter Safari-Leiste. Bei 852 × 283 Pixeln bleiben links und rechts je 59 Pixel und unten 20 Pixel für den Geräterand frei. Kontrolliere die Bildschirme in beiden Drehrichtungen.
+
+Drehe das Gerät nach dem Start. Prüfe, dass der Spielhinweis und im Duell die Anzeige für den zweiten Platz die Steuerung frei lassen. Der Hinweis beginnt auf dem breiten Touchbildschirm rechts vom Steuerknüppel. Das verhindert, dass die erste Anweisung auf dem iPad verdeckt wird.
+
 Im Licht des Lavahiebs den Schild halten und wieder lösen. Eine Rolle und einen einzelnen Hieb ausführen, anschließend die Pause prüfen.
 
 Mit eingerichteter Testumgebung laufen `npm test`, `npm run test:browser`, `npm run test:online`. Für die letzte Prüfung brauchen die beiden Browser eine Netzverbindung. Die [Architektur](docs/ARCHITEKTUR.md) nennt die verwendeten Bausteine und die Grenzen der Prüfung.
