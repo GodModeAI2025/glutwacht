@@ -134,14 +134,14 @@ function caldera(){
     smoke.material.opacity=.83;
   }
   for(const a of [-1.22,1.22,3.3]){
-    const p=new T.PointLight(0xff5011,182,32,1.72);p.position.copy(polar(a,12,4));scene.add(p);
+    const p=new T.PointLight(0xff6419,168,31,1.72);p.position.copy(polar(a,12,4));scene.add(p);
   }
 }
 
 function setup(){
   $('#hud').innerHTML='<div class="heat"><span>Basaltriese</span><b id="pattern"></b></div><div class="meter"><i id="giant"></i></div><div class="heat small"><span>Ritter</span><b id="hearts"></b></div><div class="meter small"><i id="fighter"></i></div>';
-  world({top:'#0c090b',horizon:'#7d220c',ground:'#68270e',ambient:'#ff9954',light:'#ff961c',sun:[-42,51,-62],glow:0,hemi:.94,power:1.55,
-    density:.0094,fog:'#54210e',reflect:.45,exposure:1.17,shadow:21,map:1024});
+  world({top:'#0c090b',horizon:'#7d220c',ground:'#68270e',ambient:'#ffd4ae',light:'#ffa032',sun:[-42,51,-62],glow:0,hemi:1.18,power:1.86,
+    density:.0087,fog:'#552138',reflect:.4,exposure:1.11,shadow:21,map:1024});
   giant();caldera();renderer.compile(scene,camera);
 }
 function reset(){
@@ -334,7 +334,7 @@ function draw(dt,t){
 run({duo:team.duo,id:'glutwacht',title:'Glut\nwacht',over:'Vulkan    /    Der Basaltriese',start:'Antreten',
   text:'Seine Risse glühen vor dem Schlag. Rolle unter der Peitsche hindurch oder pariere im letzten Moment.',
   aside:'Geh nah an die Füße. Wenn das Herz offenliegt, fehlt noch ein Treffer.',
-  keys:'WASD   Gehen      J oder Klick   Hieb      ␣   Rolle      K   Schild',
-  phone:'Links steuern, rechts schlagen, rollen oder den Schild heben.',
+  controls:[['WASD','Gehen'],['J / Klick','Hieb'],['Leertaste','Rolle'],['K halten','Schild heben']],
+  phone:'Links steuern. Mit „Hieb“ zuschlagen, mit „Rolle“ ausweichen oder „Schild“ halten.',
   actions:[['KeyJ','Hieb','J'],['Space','Rolle','␣'],['KeyK','Schild','K']],mouseKey:'KeyJ',mouseAxis:true,
   hintDuration:2.41,loss:'Der Vulkan wacht',victory:'Der Vulkan ruht',setup,reset,tick,draw});

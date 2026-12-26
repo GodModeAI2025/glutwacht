@@ -75,3 +75,33 @@ Die Peitsche folgt einer Catmull-Rom-Kurve in Three.js. Die Trefferprüfung nutz
 Der Test spielt eine vollständige Runde mit allen vier Angriffen, öffnet das Herz und setzt den letzten Hieb. Ein eigener Versuch prüft die zeitlich abgepasste Parade, ausbleibenden Schaden und die Niederlage ohne weitere Eingabe. Der Ritter rollt unter der Lavapeitsche hindurch und zieht die kalte Klinge durch den Schlag. Prüfe den Vergleich bei identischer Eingabefolge. Miss die Bildrate mit laufender Uhr. Prüfe Start und Steuerung bei 320 Pixeln Breite, Hoch- und Querformat. Spiele zu zweit bis zur Wertung, trenne den Datenkanal und prüfe Wiederaufnahme und Revanche. Protokolliere, was wirklich auf Geräten und was in Browserprozessen geprüft wurde.
 
 Die Kamera hält den Gegner im Blick und folgt der Kreisbahn des Ritters. Treffer werden über Entfernungen und Zeitfenster ausgewertet. Das Bild leuchtet bei Treffern kurz auf.
+
+## Grafik und Steuerung · 26. Dezember 2026
+
+Weiche den Attacken des Basaltriesen aus. Nutze den Schild und finde eine Lücke für deinen Hieb. Erhalte Regeln, Spielstände und vorhandene Spielarten. Nutze die bestehende Darstellung und Eingabesteuerung. Zeige die nächste Aktion vor dem Auslösen und gib nach der Eingabe eine sichtbare Rückmeldung. Bewahre das Solospiel ohne Netz und den zweiten Platz per Einladungslink.
+
+### Bedienung
+
+WASD – Gehen · J / Klick – Hieb · Leertaste – Rolle · K halten – Schild heben
+
+Links steuern. Mit „Hieb“ zuschlagen, mit „Rolle“ ausweichen oder „Schild“ halten.
+
+### Was sich im Spiel gezeigt hat
+
+Ein gehaltener Schild ist eine andere Eingabe als eine kurze Rolle. Der Hilfetext benennt beides und die gedrückte Taste zeigt an, wie lange der Schutz angefordert ist.
+
+Das Licht auf der Rüstung ist heller und neutraler. Violetter Dunst trennt den Hintergrund von den orangefarbenen Schlägen und Rissen im Boden.
+
+### Wiederholbare Prüfung
+
+Im Licht des Lavahiebs den Schild halten und wieder lösen. Eine Rolle und einen einzelnen Hieb ausführen, anschließend die Pause prüfen.
+
+Mit eingerichteter Testumgebung laufen `npm test`, `npm run test:browser`, `npm run test:online`. Für die letzte Prüfung brauchen die beiden Browser eine Netzverbindung. Die [Architektur](docs/ARCHITEKTUR.md) nennt die verwendeten Bausteine und die Grenzen der Prüfung.
+
+### Bildvergleich
+
+Bild 5 von 12, Spielschritt 130 im selben Ablauf. [Spielszene als GIF ansehen](bilder/spiel.gif).
+
+| Vorher | Nachher |
+| --- | --- |
+| ![Glutwacht vor der Änderung](bilder/steuerung-vorher.jpg) | ![Glutwacht nach der Änderung](bilder/steuerung-nachher.jpg) |

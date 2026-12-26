@@ -2,6 +2,8 @@
 
 [**Spielen**](https://godmodeai2025.github.io/glutwacht/)
 
+[**Spielszene als GIF** · 3,0 s](bilder/spiel.gif) · [Vorher und nachher](PROMPT.md#bildvergleich) · [Steuerung](PROMPT.md#bedienung) · [Architektur](docs/ARCHITEKTUR.md)
+
 Ein Ritter tritt gegen den Basaltriesen an. Vor der Lavapeitsche, dem Faustschlag, der Trittwelle und den Feuerspalten glühen seine Risse heller. Unter halber Stärke greift er schneller an. Ist sein Panzer gebrochen, entscheidet ein letzter Treffer aufs Herz.
 
 ## Start und Steuerung
